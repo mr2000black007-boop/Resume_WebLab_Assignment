@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moses Richard | Bio-data</title>
+    <meta name="description" content="Bio-data / personal profile of Moses Richard">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQnZYk+qImNgWZ0Vx+zv+c7WzJ3tA97A8pmNv8=" crossorigin="anonymous"></script>
+    <script src="js/script.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+    <div class="container header-inner">
+        <div class="brand">
+            <h1>Moses Richard</h1>
+            <p class="tagline">Game Developer | Diploma in Engineering (Gaming &amp; Animation)</p>
+        </div>
+        <nav class="main-nav" id="main-nav">
+            <ul class="nav-list">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html" class="active">Bio-data</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation">
+            <span class="bar"></span>
+            <span class="bar"></span>
+            <span class="bar"></span>
+        </button>
+    </div>
+</header>
+
+<main class="container biodata-layout">
+    <header class="page-header">
+        <h1 class="page-title">Bio-data</h1>
+        <p class="page-subtitle">Personal particulars and family details</p>
+    </header>
+
+    <section class="bio-section">
+        <h2 class="section-title"><span class="section-icon">👤</span>Personal Details</h2>
+        <table class="bio-table">
+            <thead>
+                <tr><th colspan="2">Personal Information</th></tr>
+            </thead>
+            <tbody>
+                <tr><th>Full Name</th><td>Moses Richard</td></tr>
+                <tr><th>Date of Birth</th><td><time datetime="2006-03-04">4 March 2006</time></td></tr>
+                <tr><th>Age</th><td>20 Years</td></tr>
+                <tr><th>Gender</th><td>Male</td></tr>
+                <tr><th>Nationality</th><td>Indian</td></tr>
+                <tr><th>Religion</th><td>Christian</td></tr>
+                <tr><th>Marital Status</th><td>Single</td></tr>
+                <tr><th>Place</th><td>Bangalore</td></tr>
+                <tr><th>Languages Known</th>
+                    <td>
+                        <dl class="inline-dl">
+                            <dt>Kannada</dt><dd>Native</dd>
+                            <dt>English</dt><dd>Fluent</dd>
+                            <dt>Hindi</dt><dd>Conversational</dd>
+                            <dt>Telugu</dt><dd>Conversational</dd>
+                            <dt>Tamil</dt><dd>Conversational</dd>
+                            <dt>Malayalam</dt><dd>Basic</dd>
+                        </dl>
+                    </td>
+                </tr>
+                <tr><th>Experience</th><td>Fresher</td></tr>
+                <tr><th>Extra-curricular Activities</th><td>Sports</td></tr>
+                <tr><th>Joining Time Period</th><td>Immediately</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="bio-section">
+        <h2 class="section-title"><span class="section-icon">📚</span>Educational Background</h2>
+        <table class="bio-table">
+            <thead>
+                <tr><th>Qualification</th><th>Specialisation</th><th>Institution</th><th>Board / University</th><th>Year</th><th>Marks / Grade</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Diploma in Engineering</td><td>Gaming and Animation</td><td>Government Polytechnic Immadihalli</td><td>Dept. of Technical Education, Karnataka</td><td>2025</td><td>8.7 CGPA</td></tr>
+                <tr><td>SSLC</td><td>English Medium</td><td>Endeavour International School</td><td>SSLC Board</td><td>2022</td><td>78.88%</td></tr>
+            </tbody>
+        </table>
+    </section>
+
+    <section class="bio-section">
+        <h2 class="section-title"><span class="section-icon">📍</span>Address</h2>
+        <address>
+            <strong>Moses Richard</strong><br>
+            Sulikunte Colony (Sarjapur),<br>
+            Bangalore-562125,<br>
+            Karnataka, India
+        </address>
+    </section>
+
+    <div class="bio-actions no-print">
+        <button class="btn btn-primary" id="print-biodata">🖨 Print Bio-data</button>
+        <a href="resume.html" class="btn btn-outline">View Resume</a>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Moses Richard. Built with HTML5, CSS3, jQuery.</p>
+    </div>
+</footer>
+
+</body>
+</html>
